@@ -1,17 +1,5 @@
-
-for(var i=0; i<document.querySelectorAll(".drum").length; i++)
-        document.querySelectorAll(".drum")[i].addEventListener("click",
-        function ()
-        {
-                makeSound(this.innerHTML);
-        }
-);
-document.addEventListener("keydown",
-        function (event)
-        {
-                makeSound(event.key);
-        }
-);
+$(".drum").click(function(){makeSound(this.innerHTML);});
+$(document).keydown(function(event){makeSound(event.key);});
 function makeSound(key)
 {
         var aud;
